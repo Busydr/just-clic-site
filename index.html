@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Just-Clic, commandes de restaurant sur WhatsApp</title>
+<meta name="description" content="Page de présentation de Just-Clic, un bot WhatsApp de prise de commande pour restaurants et fast-foods. Le visiteur essaie une commande de démonstration, fait avancer la commande côté cuisine, puis trouve le contact des créateurs. Style futuriste bleu cobalt et corail, avec un burger en orbite. Portfolio, vitrine, landing page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600&family=Unbounded:wght@600&display=swap">
+<style>
+:root{color-scheme:dark;--blue:#1b2be6;--deep:#0a1178;--white:#fff;--coral:#ff7a59;--ink:#080c4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--blue);color:var(--white);font:16px/1.6 Sora,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+h1,h2,h3{font-family:Unbounded,Sora,system-ui,sans-serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(31px,4.1vw,50px)}h2{font-size:clamp(25px,3.2vw,40px)}h3{font-size:18px;line-height:1.3}
+p{margin:0;max-width:62ch}a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:24px;border:2px solid transparent;background:var(--coral);color:var(--ink);font:600 16px/1.2 Sora,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.line{background:none;border-color:currentColor;color:inherit}
+.btn:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#top{padding-top:20px;padding-bottom:0;background:linear-gradient(#1220b8,#2a45f5);overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}
+nav b{font:600 20px Unbounded,Sora,sans-serif;margin-right:auto}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:24px;align-items:center;padding-block:24px 40px}
+.hero p{font-size:18px;margin:22px 0 28px;max-width:44ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero svg{width:100%;height:auto;display:block;overflow:visible}
+.float{animation:f 7s ease-in-out infinite alternate}@keyframes f{to{transform:translateY(-12px)}}
+@media(max-width:600px){nav{gap:0 18px}nav b{width:100%}nav a{font-size:15px}}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);padding-top:20px}.hero svg{max-width:460px;margin:auto}}
+</style>
+<header class="band" id="top"><div class="in">
+<nav aria-label="Navigation"><b>Just-Clic</b><a href="#demo">Démo</a><a href="#atouts">Atouts</a><a href="#avancement">Avancement</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div>
+<h1>Vos clients commandent sur WhatsApp. Votre cuisine suit.</h1>
+<p>Just-Clic est un bot WhatsApp pour restaurants et fast-foods. Il présente le menu, prend la commande et prévient le client dès qu'elle est prête.</p>
+<div class="acts"><a class="btn" href="#demo">Essayer la démo</a><a class="btn line" href="#contact">Nous contacter</a></div>
+</div>
+<svg viewBox="0 0 600 560" role="img" aria-label="Un burger en orbite, entouré d'un anneau et de messages de commande">
+<defs>
+<linearGradient id="bun" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc48a"/><stop offset="1" stop-color="#f07a3c"/></linearGradient>
+<linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b78ff"/><stop offset="1" stop-color="#1a28d0"/></linearGradient>
+<linearGradient id="ring" x1="0" x2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#9db4ff"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+<clipPath id="cb"><path d="M168 262C168 160 232 118 300 118s132 42 132 144q0 12-14 12H182q-14 0-14-12Z"/></clipPath>
+</defs>
+<circle cx="300" cy="285" r="236" fill="url(#orb)"/>
+<circle cx="300" cy="285" r="272" fill="none" stroke="#8ea4ff" stroke-width="1.5" stroke-dasharray="2 12" stroke-linecap="round"/>
+<g fill="#fff"><circle cx="52" cy="120" r="3"/><circle cx="566" cy="96" r="4"/><circle cx="548" cy="470" r="3"/><circle cx="84" cy="500" r="4"/><circle cx="20" cy="330" r="2.5"/></g>
+<g transform="rotate(-16 300 290)"><path d="M32 290a268 74 0 0 1 536 0" fill="none" stroke="url(#ring)" stroke-width="20" opacity=".75"/></g>
+<g class="float">
+<path d="M168 262C168 160 232 118 300 118s132 42 132 144q0 12-14 12H182q-14 0-14-12Z" fill="url(#bun)"/>
+<g clip-path="url(#cb)"><path d="M440 110v180H230c120-10 170-70 160-180Z" fill="#c9501f" opacity=".45"/><path d="M190 226c8-52 42-82 84-90" fill="none" stroke="#ffe6c9" stroke-width="10" stroke-linecap="round"/></g>
+<g fill="#fff1dc"><ellipse cx="262" cy="172" rx="10" ry="5" transform="rotate(-24 262 172)"/><ellipse cx="312" cy="152" rx="10" ry="5"/><ellipse cx="350" cy="184" rx="10" ry="5" transform="rotate(26 350 184)"/><ellipse cx="300" cy="204" rx="10" ry="5" transform="rotate(8 300 204)"/><ellipse cx="236" cy="222" rx="10" ry="5" transform="rotate(-14 236 222)"/><ellipse cx="384" cy="228" rx="10" ry="5" transform="rotate(20 384 228)"/></g>
+<path d="M156 284q18-16 36 0t36 0 36 0 36 0 36 0 36 0 36 0 36 0v16q-18 18-36 2t-36 2-36-2-36 2-36-2-36 2-36-2-36-2Z" fill="#5fd08a"/>
+<rect x="166" y="302" width="268" height="18" rx="9" fill="#ff5a4d"/>
+<path d="M164 318h272l-48 14-30 26-34-26H164Z" fill="#ffd35c"/>
+<rect x="162" y="332" width="276" height="40" rx="20" fill="#7a2f1d"/><path d="M182 342h150" stroke="#b05a3c" stroke-width="6" stroke-linecap="round"/>
+<path d="M170 380h260v18q0 44-46 44H216q-46 0-46-44Z" fill="url(#bun)"/><path d="M430 380v18q0 44-46 44H290c70-4 98-26 104-62Z" fill="#c9501f" opacity=".45"/>
+</g>
+<g transform="rotate(-16 300 290)"><path d="M32 290a268 74 0 0 0 536 0" fill="none" stroke="url(#ring)" stroke-width="24"/></g>
+<g font-family="Sora,sans-serif" font-weight="600" font-size="19">
+<path d="M36 74h190a20 20 0 0 1 20 20v26a20 20 0 0 1-20 20H70l-26 20 4-22a20 20 0 0 1-32-18V94a20 20 0 0 1 20-20Z" fill="#fff"/><text x="38" y="114" fill="#080c4a">Un burger, svp !</text>
+<path d="M352 462h206a20 20 0 0 1 20 20v26a20 20 0 0 1-20 20h-4l6 20-28-20H352a20 20 0 0 1-20-20v-26a20 20 0 0 1 20-20Z" fill="#ff7a59"/><text x="354" y="502" fill="#080c4a">Commande prête</text>
+</g>
+</svg>
+</div></div></header>
+
+<style>
+#demo{background:var(--white);color:var(--ink);color-scheme:light}
+.duo{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:36px;align-items:center;justify-content:center}
+#demo .lead{margin-top:14px}
+.phone{background:var(--ink);border-radius:44px;padding:12px;box-shadow:0 24px 50px #0a117840}
+.scr{background:#e3e8ff;border-radius:33px;overflow:hidden;display:flex;flex-direction:column;height:560px}
+.scr header{background:var(--blue);color:#fff;padding:16px 22px;font-weight:600}
+.scr header small{display:block;font-weight:400;font-size:13px}
+#chat{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:9px;font-size:15px;line-height:1.45}
+#chat p{padding:9px 14px;border-radius:18px 18px 18px 5px;background:#fff;max-width:86%;align-self:flex-start;white-space:pre-line}
+#chat p.me{background:var(--blue);color:#fff;border-radius:18px 18px 5px 18px;align-self:flex-end}
+#chat p.ok{background:var(--coral);font-weight:600}
+#opts{display:grid;gap:8px;padding:12px 14px 18px;background:#fff}
+#opts button{min-height:44px;border:2px solid var(--blue);border-radius:22px;background:#fff;color:var(--blue);font:600 15px Sora,sans-serif;cursor:pointer;padding:6px 14px}
+#opts button:hover{background:var(--blue);color:#fff}
+#opts span{font-size:14px;text-align:center;padding:10px}
+.dash h3{margin-bottom:4px}
+.ord{border-top:2px solid var(--ink);padding:20px 0;margin-top:18px}
+.ord strong{font-size:18px;display:block}
+.bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:16px 0}
+.bar span{border-top:8px solid #d4dbff;padding-top:8px;font-size:14px}
+.bar .on{border-color:var(--blue);font-weight:600}.bar .end{border-color:var(--coral)}
+.note{font-size:14px;margin-top:20px}
+@media(max-width:680px){.duo{grid-template-columns:minmax(0,1fr)}.phone{max-width:390px;width:100%;margin:auto}.scr{height:520px}}
+</style>
+<section class="band" id="demo"><div class="in">
+<h2>Passez une commande, puis préparez-la</h2>
+<p class="lead">Jouez le client sur le téléphone, puis le restaurant sur le tableau de bord.</p>
+<div class="duo">
+<div class="phone"><div class="scr"><header>Restaurant démo<small>Bot Just-Clic</small></header><div id="chat" aria-live="polite" tabindex="0" aria-label="Conversation"></div><div id="opts"></div></div></div>
+<div class="dash"><h3>Tableau de bord du restaurant</h3><p>Chaque commande arrive ici, déjà écrite.</p><div id="ord" class="ord"></div><button class="btn" id="next" type="button"></button>
+<p class="note">Démonstration simplifiée : le restaurant, les plats et les prix sont des exemples. Aucun message réel n'est envoyé.</p></div>
+</div></div></section>
+
+<style>
+#atouts{background:var(--deep)}
+.vs{margin-top:36px}
+.vs div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px 48px;padding:26px 0;border-top:1px solid #6a7bff;align-items:center}
+.vs p:first-child{color:#c3ccff}
+.vs h3{font-size:clamp(18px,2.1vw,25px)}
+.vs h3+p{margin-top:8px}
+@media(max-width:600px){.vs div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="atouts"><div class="in">
+<h2>Moins d'appels, moins d'erreurs</h2>
+<div class="vs">
+<div><p>Le téléphone sonne sans arrêt en plein service.</p><section><h3>Le bot répond et prend la commande</h3><p>Votre équipe reste concentrée sur la cuisine et les clients sur place.</p></section></div>
+<div><p>Un plat mal entendu, une préférence oubliée.</p><section><h3>Tout est écrit par le client</h3><p>Il choisit dans le menu et indique ses préférences. Vous lisez exactement ce qu'il veut.</p></section></div>
+<div><p>Le client attend ou rappelle pour savoir où ça en est.</p><section><h3>Un message part quand c'est prêt</h3><p>Vous passez la commande à « prête » et le client est prévenu automatiquement.</p></section></div>
+<div><p>Une application de plus à télécharger.</p><section><h3>Rien à installer pour vos clients</h3><p>Tout se passe dans WhatsApp.</p></section></div>
+</div></div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:36px}
+.two>div{border-top:8px solid var(--coral);padding-top:20px}.two>div+div{border-color:#8ea4ff}
+.two ul{list-style:none;padding:0;margin:14px 0 0}.two li{padding:12px 0;border-bottom:1px solid #6f82ff}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="avancement"><div class="in">
+<h2>Le système fonctionne déjà de bout en bout</h2>
+<div class="two">
+<div><h3>En place aujourd'hui</h3><ul><li>Prise de commande sur WhatsApp, avec un numéro de test</li><li>Enregistrement de chaque commande</li><li>Tableau de bord web pour le restaurant</li><li>Message automatique au client quand c'est prêt</li><li>Service hébergé en ligne</li></ul></div>
+<div><h3>Prochaines étapes</h3><ul><li>Un vrai numéro WhatsApp Business</li><li>Des photos du menu et des plats</li><li>La compréhension des phrases longues</li><li>L'ouverture à plusieurs restaurants</li></ul></div>
+</div></div></section>
+
+<style>
+#contact{background:var(--coral);color:var(--ink)}
+#contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(24px,5vw,72px);align-items:end}
+#contact p{margin-top:16px}.tels{display:grid;gap:36px}
+.num{font:600 clamp(29px,4.6vw,54px)/1.1 Unbounded,Sora,sans-serif;white-space:nowrap;margin-bottom:20px}
+#contact .btn{background:var(--ink);color:#fff}#contact .line{background:none;color:var(--ink)}
+#contact :focus-visible{outline-color:var(--ink)}
+footer{background:var(--ink);padding:22px max(5vw,16px);font-size:14px}
+@media(max-width:680px){#contact .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact"><div class="in">
+<div><h2>Parlons de votre restaurant</h2><p>Just-Clic est un projet de <strong>ZERBO Bony</strong> et <strong>OUEDRAOGO Armel</strong>. Écrivez-nous pour voir le bot en action ou devenir partenaire.</p></div>
+<div class="tels"><div><div class="num">55 05 59 23</div><div class="acts"><a class="btn" href="https://wa.me/22655055923" target="_blank" rel="noopener">Écrire sur WhatsApp</a><button class="btn line" id="copy" data-n="+22655055923" type="button">Copier le numéro</button></div></div><div><div class="num">05 42 42 06</div><div class="acts"><a class="btn" href="https://wa.me/22605424206" target="_blank" rel="noopener">Écrire sur WhatsApp</a><button class="btn line" id="copy2" data-n="+22605424206" type="button">Copier le numéro</button></div></div></div>
+</div></section>
+<footer><div class="in">Just-Clic, ZERBO Bony &amp; OUEDRAOGO Armel, Burkina Faso</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const dishes=[['Burger maison','2 000 F'],['Poulet braisé','3 500 F'],['Riz sauce arachide','1 000 F']];
+const prefs=['Sans piment','Bien pimenté','Sans oignon'];
+const steps=['Validée','En préparation','Prête'];
+let s={d:-1,p:-1,st:-1};
+function draw(){
+  const m=[['','Bonjour et bienvenue ! Que souhaitez-vous commander ?\n\n'+dishes.map(x=>x[0]+' : '+x[1]).join('\n')]];
+  if(s.d>=0)m.push(['me',dishes[s.d][0]],['','Très bon choix. Une préférence ?']);
+  if(s.p>=0)m.push(['me',prefs[s.p]],['',`Votre commande :\n${dishes[s.d][0]}, ${prefs[s.p].toLowerCase()}\nTotal : ${dishes[s.d][1]}\n\nJe confirme ?`]);
+  if(s.st>=0)m.push(['me','Je confirme'],['','Commande validée. Vous recevrez un message dès qu\'elle sera prête.']);
+  if(s.st===2)m.push(['ok','Votre commande est prête, vous pouvez venir la récupérer !']);
+  $('chat').innerHTML=m.map(x=>`<p class="${x[0]}">${x[1]}</p>`).join('');
+  $('chat').scrollTop=m.length>1?1e5:0;
+  const o=s.d<0?dishes.map(x=>x[0]):s.p<0?prefs:s.st<0?['Je confirme','Recommencer']:s.st===2?['Nouvelle commande']:null;
+  $('opts').innerHTML=o?o.map((t,i)=>`<button type="button" data-i="${i}">${t}</button>`).join(''):'<span>À la cuisine de jouer, sur le tableau de bord.</span>';
+  $('ord').innerHTML=s.st<0?'<strong>En attente d\'une commande</strong><p>Terminez la commande sur le téléphone pour la voir apparaître.</p>':
+    `<strong>${dishes[s.d][0]}</strong><p>${prefs[s.p]}, ${dishes[s.d][1]}</p><div class="bar">${steps.map((t,i)=>`<span class="${i<=s.st?'on':''} ${i===2&&s.st===2?'end':''}">${t}</span>`).join('')}</div>${s.st===2?'<p>Le client vient d\'être prévenu.</p>':''}`;
+  $('next').hidden=s.st<0||s.st===2;$('next').style.display=$('next').hidden?'none':'';
+  $('next').textContent=s.st===0?'Lancer la préparation':'Marquer comme prête';
+}
+$('opts').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;
+  if(s.d<0)s.d=i;else if(s.p<0)s.p=i;else if(s.st<0&&i===0)s.st=0;else s={d:-1,p:-1,st:-1};
+  draw();
+});
+$('next').addEventListener('click',()=>{if(s.st<2)s.st++;draw()});
+for(const b of [$('copy'),$('copy2')])b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.n);b.textContent='Numéro copié'}catch(e){b.textContent=b.dataset.n}
+});
+draw();
+}
+</script>
+</body>
+</html>
